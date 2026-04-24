@@ -17,7 +17,8 @@ export default defineConfig({
     ],
     socialLinks: [{ icon: 'github', link: 'https://github.com/mbtech-nl' }],
     footer: {
-      message: 'Released under the MIT License where applicable.',
+      message:
+        'Released under the MIT License where applicable. <a href="https://github.com/sponsors/mannes" rel="noopener noreferrer">Sponsor on GitHub</a>',
       copyright: 'Copyright © mbtech-nl',
     },
     search: { provider: 'local' },
